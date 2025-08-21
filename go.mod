@@ -1,9 +1,11 @@
 module github.com/containers/psgo
 
-go 1.23.0
+go 1.23.3
+
+toolchain go1.24.6
 
 require (
-	github.com/containers/storage v1.59.1
+	go.podman.io/storage v1.59.1-0.20250820085751-a13b38f45723
 	github.com/moby/sys/user v0.4.0
 	github.com/stretchr/testify v1.10.0
 	golang.org/x/sys v0.35.0
